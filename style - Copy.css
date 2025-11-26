@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: arial;
+}
+form{
+    width: 350px;
+    margin: 20px auto;
+    padding: 10px;
+    border: 1px solid rgb(15, 15, 15);
+}
+h3{
+    border-bottom: 2px solid red;
+    padding-bottom: 5px;
+}
+.field1{
+    margin-top: 10px;
+    /* background-color: lightgrey;  поробуй вставить и узнаешь разницу*/
+}
+.field{
+    background-color: lightgrey;
+    width: 300px;
+    height: 25px;
+}
+.colored{
+    color: red;
+}
+.labelagreement{
+    margin-top: 10px;
+}
+input{
+    outline: none;
+}
+button{
+    display: block;
+    margin-top: 8px;
+    background-color: rgb(147, 52, 52);
+    color: white;
+    border: none;
+    padding: 10px;
+}
